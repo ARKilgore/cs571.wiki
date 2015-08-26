@@ -9,12 +9,12 @@
 
 * Create a [Github](http://github.com) account if you don't already have one.
 * Fork this repository by clicking the `Fork` button at the right-upper corner.
-* Import the forked repository to the IDE (e.g., [Eclipse](http://eclipse.org), [IntelliJ](https://www.jetbrains.com/idea/)) on your local machine as a Java project.
+* Import the forked repository to the IDE (e.g., [Eclipse](http://eclipse.org), [IntelliJ](https://www.jetbrains.com/idea/)) as a Java project on your local machine.
 * Compile the project with either a command line or your IDE.
 ```
 mvn compile
 ```
 * Run the [MavenTest](../tree/master/edu/emory/mathcs/nlp/bin/MavenTest).
 * Take the [screenshot](../blob/master/src/test/resources/img/jinho_choi.png) showing the success of your unit test and rename it with your full name (e.g., `jinho_choi.png`).
-* Put the screenshot under the [img](../tree/master/src/test/resources/img) folder.
-* Commit and push your change to your remote repository.
+* Put the screenshot under your [img](../tree/master/src/test/resources/img) folder.
+* Commit and push your change to your Github repository.
