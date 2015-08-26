@@ -16,5 +16,5 @@ mvn compile
 ```
 * Run the [MavenTest](../tree/master/edu/emory/mathcs/nlp/bin/MavenTest).
 * Take the [screenshot](../blob/master/src/test/resources/img/jinho_choi.png) showing the success of your unit test and rename it with your full name (e.g., `jinho_choi.png`).
-* Put the screenshot under the [img](blob/master/src/test/resources/img/) folder.
+* Put the screenshot under the [img](../tree/master/src/test/resources/img) folder.
 * Commit and push your change to your remote repository.
