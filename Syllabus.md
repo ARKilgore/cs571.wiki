@@ -15,10 +15,10 @@
 
 ## Grading
 
-* Homework assignments: 30%.
+* Homework assignments: 40%.
 * Take-home quizzes: 10%.
-* Project proposal: 25%.
-* Final project: 35%.
+* Project proposal: 20%.
+* Final project: 30%.
 * Your work is governed by the [Emory Honor Code](http://catalog.college.emory.edu/academic/policy/honor_code.html) and the [Math/CS SPCA](http://mathcs.emory.edu/spca.php). Honor code violations on any submission will be referred to the [Emory Honor Council](http://college.emory.edu/home/academic/honor-council/).
 
 ## Notes
