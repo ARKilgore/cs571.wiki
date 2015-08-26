@@ -1,6 +1,6 @@
 || Topics | | Assignments |
 |:---:|---|---|---|
-|08/26| [Introduction]() |  | quiz 0 |
+|08/26| [Introduction]() | [ex](Getting-Started) | [quiz 0](Getting-Started#quiz) | | quiz 0 |
 |08/31| [Online learning algorithms]() |  |  |
 |09/02| [Part-of-speech tagging]() |  | quiz 1 |
 |09/07| Labor day |  |  |
