@@ -1,4 +1,4 @@
-#### Natural Language Processing
+#### CS571: Natural Language Processing
 * [Syllabus](Syllabus).
 * [Schedule](Schedule).
 
