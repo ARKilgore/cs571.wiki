@@ -3,18 +3,18 @@
 * [Java SE Development Kit](http://www.oracle.com/technetwork/java/javase/): 1.8.x or above.
 * [Apache Maven](http://maven.apache.org/index.html): 3.1.x or above.
 * [Git](http://git-scm.com/): 2.3.x or above.
+* [LaTex](http://www.latex-project.org/latex3.html).
 
 ## Quiz
 
 * Create a [Github](http://github.com) account if you don't already have one.
-* Clone this repository on your local machine.
-```
-git clone https://github.com/emory-courses/cs571.git
-```
-* Import the cloned repository to your IDE as a Java project (e.g., [Eclipse](http://eclipse.org), [IntelliJ](https://www.jetbrains.com/idea/)).
-* Compile the project either with a command line or your IDE.
+* Fork this repository by clicking the `Fork` button at the right-upper corner.
+* Import the forked repository to the IDE (e.g., [Eclipse](http://eclipse.org), [IntelliJ](https://www.jetbrains.com/idea/)) on your local machine as a Java project.
+* Compile the project with either a command line or your IDE.
 ```
 mvn compile
 ```
 * Run the [MavenTest](../tree/master/edu/emory/mathcs/nlp/bin/MavenTest).
-* Submit.
+* Take the [screenshot](../blob/master/src/test/resources/img/jinho_choi.png) showing the success of your unit test and rename it with your full name (e.g., `jinho_choi.png`).
+* Put the screenshot under the [img](blob/master/src/test/resources/img/) folder.
+* Commit and push your change to your remote repository.
