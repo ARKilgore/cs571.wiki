@@ -21,6 +21,6 @@ mvn compile
 
 ## Quiz 1
 
-* Run [POSTest](../blob/master/src/test/java/edu/emory/mathcs/nlp/component/pos/POSTest) with more than one machine learning algorithms and hyper-parameters.
-* Use ambiguity classes as features and see how the accuracy changes.
+* Run [POSTest](../blob/master/src/test/java/edu/emory/mathcs/nlp/component/pos/POSTest.java) with several machine learning algorithms and hyper-parameters.
+* Use ambiguity classes as features and see how the accuracy improves.
 * Create a wiki page `Part-of-Speech Tagging Results` under your repository and report your findings.
