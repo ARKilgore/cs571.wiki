@@ -14,7 +14,7 @@
 ```
 mvn compile
 ```
-* Run the [MavenTest](../tree/master/edu/emory/mathcs/nlp/bin/MavenTest).
+* Run the [MavenTest](../blob/master/src/test/java/edu/emory/mathcs/nlp/bin/MavenTest.java).
 * Take the [screenshot](../blob/master/src/test/resources/edu/emory/mathcs/nlp/img/jinho_choi.png) showing the success of your unit test and rename it with your full name (e.g., `jinho_choi.png`).
-* Put the screenshot under your [img](../tree/master/src/test/resources/edu/emory/mathcs/nlp/img) folder.
+* Put the screenshot under your [img](../blob/master/src/test/resources/edu/emory/mathcs/nlp/img) folder.
 * Commit and push your change to your Github repository.
