@@ -5,7 +5,7 @@
 * [Git](http://git-scm.com/): 2.3.x or above.
 * [LaTex](http://www.latex-project.org/latex3.html).
 
-## Quiz
+## Quiz 0
 
 * Create a [Github](http://github.com) account if you don't already have one.
 * Fork this repository by clicking the `Fork` button at the right-upper corner.
@@ -18,3 +18,9 @@ mvn compile
 * Take the [screenshot](../blob/master/src/test/resources/edu/emory/mathcs/nlp/img/jinho_choi.png) showing the success of your unit test and rename it with your full name (e.g., `jinho_choi.png`).
 * Put the screenshot under your [img](../blob/master/src/test/resources/edu/emory/mathcs/nlp/img) folder.
 * Commit and push your change to your Github repository.
+
+## Quiz 1
+
+* Run [POSTest](../blob/master/src/test/java/edu/emory/mathcs/nlp/component/pos/POSTest) with more than one machine learning algorithms and hyper-parameters.
+* Use ambiguity classes as features and see how the accuracy changes.
+* Create a wiki page `Part-of-Speech Tagging Results` under your repository and report your findings.
