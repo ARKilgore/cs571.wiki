@@ -2,7 +2,7 @@
 |:---:|---|---|---|
 |08/26| [Introduction](http://mathcs.emory.edu/~choi/courses/cs571/slides/introduction.pdf) | [ex](Getting-Started) | [quiz 0](Getting-Started#quiz) | | quiz 0 |
 |08/31| [Stochastic gradient descent](http://mathcs.emory.edu/~choi/courses/cs571/slides/stocastic_gradient_descent.pdf) |  |  |  |
-|09/02| [Part-of-speech tagging]() | [ex](../../blob/master/src/main/resources/edu/emory/mathcs/nlp/md/part-of-speech-tags.md) | quiz 1 |
+|09/02| [Part-of-speech tagging]() | [ex](../blob/master/src/main/resources/edu/emory/mathcs/nlp/md/part-of-speech-tags.md) | quiz 1 |
 |09/07| Labor day |  |  |
 |09/09| [Dependency parsing]() |  | quiz 2 |
 |09/14| [Dependency parsing]() |  |  |
