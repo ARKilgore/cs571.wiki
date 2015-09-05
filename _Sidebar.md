@@ -2,6 +2,7 @@
 * [Syllabus](Syllabus).
 * [Schedule](Schedule).
 * [Reading](Reading).
+* [Quizzes](Quizzes).
 
 ### Instructor ###
 * [Jinho D. Choi](http://mathcs.emory.edu/~choi)
