@@ -14,6 +14,10 @@ mvn compile
 
 ## Quiz 1
 
-* Run [POSTest](../blob/master/src/test/java/edu/emory/mathcs/nlp/component/pos/POSTest.java) with several machine learning algorithms and hyper-parameters.
-* Use ambiguity classes as features and see how the accuracy improves.
+* Read the post on [POSTagger](../blob/master/src/main/resources/md/POSTagger.md).
+* Download the training, development, and evaluation data: [wsj-pos.tgz](http://mathcs.emory.edu/~choi/courses/cs571/dat/wsj-pos.tgz).
+* Run [POSDevelop](../blob/master/src/test/java/edu/emory/mathcs/nlp/component/pos/POSDevelop.java) and show the difference between:
+ * Perceptron vs. AdaGrad.
+ * Averaging vs. non-averaging.
+ * L2-regularization (extra credit).
 * Create a wiki page `Part-of-Speech Tagging Results` under your repository and report your findings.
