@@ -1,6 +1,3 @@
-Results
-=======
-
 Perceptron v Ada Grad
 ---------------------  
 Without averaging, using a multinomial perceptron (94.22) was less accurate than using a multinomial ada grad hinge model (95.34).  
