@@ -21,6 +21,11 @@ From this it seems as if the ada grad hinge model is not improved by the use of 
 
 From this it seems as if the perceptron model is definitely improved by the use of averaging vectors. This makes sense given our understanding of the overfitting problem that the perceptron model has.
 
+Maximum Evaluation
+------------------
+Over the 100 tests run for each multinomial model, if you take the test with the single highest accuracy then the results become slightly different.  
+
+In this case, ada grad still outperforms averaged ada grad. However, averaged perceptron now not only outperforms perceptron, but also *every other model*, surpassing unaveraged ada grad as the most accurate model that was examined here (by .03 percentage points).
 
 Binomial Ada Grad Hinge Results
 99: 89.60
