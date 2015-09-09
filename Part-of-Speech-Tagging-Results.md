@@ -24,6 +24,8 @@ Over the 100 tests run for each multinomial model, if you take the test with the
 
 In this case, ada grad still outperforms averaged ada grad. However, averaged perceptron now not only outperforms perceptron, but also *every other model*, surpassing unaveraged ada grad as the most accurate model that was examined here (by .03 percentage points).
 
+
+###Some more data (even more under dat -> quizzes -> quiz1)
 Binomial Ada Grad Hinge Results
 99: 89.60
 
