@@ -1,5 +1,3 @@
-#Word2Vec Explained
-
 ###Word2Vec Class
 First, a negative sampling object is assigned to "optimizer", if the configuration has been set to negative sampling. Otherwise the optimizer will be given an Hierarchi
 calSoftmax object.
