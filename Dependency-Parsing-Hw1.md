@@ -7,7 +7,6 @@
 * Run with feature template 1 (when running include the argument '-f 1')
 * Use the model file in this repository
 
-**Instructions**
 Clone our repo and set up maven with:  
 ```
 export MAVEN_OPTS:"-Xmx20g -XX:+UseConcMark
