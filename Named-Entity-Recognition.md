@@ -7,39 +7,42 @@ F1 score: (precision * recall)/(precision + recall)   Where
 ```
 public void getF1(NERNode[] gold, NERNode[] sys)
 {
-    double t_pos = 0;
-    boolean[] found = new boolean[gold.length];
-    Arrays.fill(found, false);
+    double t_pos = 0, f_pos = 0, f_neg = 0;
 
-//look at each sys node, if it has a match in gold then increase true pos count and remove that gold node from consideration, else nothing
+//look at each node, if nodes gold_i and sys_i match, increase count of true positive
+//if they do not match, increment false negative if gold_i is tagged as a named entity, and increment false positive if sys_i is tagged as a named entity
     for(int i = 0; i < sys.length; i++)
-        for(int j = 0; j < gold.length; j++)
-            if(!found[j] && isExactMatch(sys[i], gold[j])
-            {
-                t_pos++;
-                found[j] = true;
-                break;
-            }
+        if(hasNamedEntity(gold[i])
+        {
+            if(hasNamedEntity(sys[i])
+                if(sys[i].isNamedEntity( gold[i]))    t_pos++;
+                else
+                { 
+                    f_pos++;
+                    f_neg++;
+                }
+             else
+                 f_neg++;
+        }
+        else if(hasNamedEntity(sys[i])    f_pos++;
 
-
-//don't acutally have to detect false pos/neg, totals are given by number of elements in gold, sys
-    double p = t_pos / double(sys.length);
-    double r = t_pos / double(gold.length);
+    double p = t_pos / (t_pos + f_pos);
+    double r = t_pos / (t_pos + f_neg);
     double f1 = (p*r)/(p+r);
 
     return 2d * f1;
 }
 ```
    
-The above code leverages this utility function in order to determine whether two nodes are an exact match. However, this is not guaranteed to work. To actually make this perform correctly we would have to use the index of the index of the node in its original sentence. Otherwise two nodes with the same tag and word form could cause this function to give a false positive.   
+The following is a utility function to more easily determine whether a node has been set with a named entity tag.
+
 ```
-public boolean isExactMatch(NERNode a, NERNode b)
+public boolean hasNamedEntity(NERNode a)
 {
-    if(a.isNamedEntityTag(b.getNamedEntityTag()) && a.isWordForm(b.getWordForm()))
+    if(a.getNamedEntityTag() != null)
         return true;
     else
         return false;
-//at least ensures that entity tag and word form are the same, not sure how to ensure they are the exact same tokens from the original sentence
-
 }
+
 ```
