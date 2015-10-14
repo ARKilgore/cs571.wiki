@@ -1,3 +1,9 @@
+The getF1 function traverses each node in sys, trying to find a match within the gold array. These "true positive" matches are counted and used to determine the F1 score.   
+   
+F1 score: (precision * recall)/(precision + recall)   Where   
+**precision** is True_Positive_Count/Total_Positive   and   
+**recall** is True_Positive_Count/Total_Possible_True_Positive   
+   
 ```
 public void getF1(NERNode[] gold, NERNode[] sys)
 {
@@ -21,9 +27,12 @@ public void getF1(NERNode[] gold, NERNode[] sys)
     double r = t_pos / double(gold.length);
     double f1 = (p*r)/(p+r);
 
-    return f1;
+    return 2d * f1;
 }
-
+```
+   
+The above code leverages this utility function in order to determine whether two nodes are an exact match. However, this is not guaranteed to work. To actually make this perform correctly we would have to use the index of the index of the node in its original sentence. Otherwise two nodes with the same tag and word form could cause this function to give a false positive.   
+```
 public boolean isExactMatch(NERNode a, NERNode b)
 {
     if(a.isNamedEntityTag(b.getNamedEntityTag()) && a.isWordForm(b.getWordForm()))
